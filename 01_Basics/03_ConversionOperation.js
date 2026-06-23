@@ -19,3 +19,23 @@ let booleanisLoggedIn = Boolean(isLoggedIn)
 console.log(booleanisLoggedIn);//output will be true
 /* isLoggedIn = "" => false
 isLoggedIn = "Dhruti" => true*/
+
+//******************Operations***********************
+
+let value = 3
+let negValue = -value
+console.log(negValue);//-3
+
+let str1="hello "
+let str2="Students!!"
+
+console.log(str1+str2);//or we can also do str3=str1+str2 and we will console.log(str3)
+
+console.log(typeof("1"+2));//12 , datatype = string
+
+console.log(typeof(1+"2"));//12 , datatype = string
+
+console.log(typeof("1"+2+2));//122, datatype = string
+
+console.log(typeof(1+2+"2"));//32 , datatype = string
+//check more things on ECMA standerds
